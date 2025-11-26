@@ -1,0 +1,62 @@
+[project]
+name = "indian-license-plate-detection"
+version = "1.0.0"
+description = "CPU-optimized Indian license plate detection with YOLO11 and Mistral AI"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "ultralytics>=8.3.231",
+    "opencv-python>=4.11.0.86",
+    "numpy>=2.3.5,<3.0",
+    "torch>=2.9.1",
+    "torchvision>=0.24.1",
+    "scipy>=1.16.3",
+    "scikit-image>=0.25.2",
+    "filterpy>=1.4.5",
+    "lapx>=0.5.5",
+    "easyocr>=1.7.1",
+    "python-dotenv>=1.0.0",
+    "requests>=2.32.5",
+    "pillow>=12.0.0",
+    "matplotlib>=3.10.7",
+    "tqdm>=4.66.1",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4.0",
+    "black>=24.0.0",
+    "flake8>=7.0.0",
+    "mypy>=1.8.0",
+]
+mistral = [
+    "mistralai>=0.4.0",
+]
+ocr-advanced = [
+    "paddleocr>=2.7.0",
+    "pytesseract>=0.3.10",
+]
+openvino = [
+    "openvino>=2024.0.0",
+    "openvino-dev>=2024.0.0",
+]
+all = [
+    "indian-license-plate-detection[dev,mistral,ocr-advanced,openvino]",
+]
+
+[build-system]
+requires = ["setuptools>=68.0.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["number_plate_detection"]
+
+[tool.black]
+line-length = 100
+target-version = ['py39', 'py310', 'py311']
+
+[tool.mypy]
+python_version = "3.9"
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = false

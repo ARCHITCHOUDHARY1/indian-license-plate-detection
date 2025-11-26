@@ -1,0 +1,67 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+.venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Project Specific
+output/
+*.log
+detected_plates*.json
+detected_plates*.csv
+
+# Large Files (Models & Videos)
+*.pt
+*.onnx
+*.mp4
+*.avi
+*.mov
+runs/
+datasets/
+yolo-weights/*.pt
+yolo-weights/*.onnx
+videos/*.mp4
+videos/*.avi
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+!.env.example
+
+# Temporary files
+temp/
+tmp/
+*.tmp
+*.zip
